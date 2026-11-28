@@ -1,1 +1,6 @@
 @import "tailwindcss";
+@layer components {
+  .nav-item {
+    @apply size-18 capitalize px-3 py-0.5 rounded-md bg-pink-300 transition-all hover:bg-pink-500 flex justify-center items-center cursor-pointer hover:text-stone-100;
+  }
+}
